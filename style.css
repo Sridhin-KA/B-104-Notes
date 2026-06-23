@@ -34,6 +34,7 @@ nav {
 nav ul {
     display: flex;
     list-style: none;
+    color: black;
 }
 
 nav ul li {
@@ -77,6 +78,7 @@ nav ul li a:hover {
     text-decoration: none;
     border-radius: 5px;
     font-weight: bold;
+
 }
 
 /* About */

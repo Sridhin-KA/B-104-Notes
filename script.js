@@ -1,1 +1,3 @@
-console.log('Hello world')
+let x = 0
+
+console.log(x);
