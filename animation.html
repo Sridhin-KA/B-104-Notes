@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* @keyframes mypage{
+           from{
+            background-color:rgb(255, 0, 0);
+           } 
+           to{
+            background-color:blue;
+           }
+        } */
+
+        @keyframes mypage{
+            0%{
+               
+                left:0px;
+                top:0px
+            }
+            25%{
+               
+                left:1000px;
+                top:0px
+            }
+            50%{
+             
+                left:200px;
+                top:200px
+            }
+            75%{
+               
+                left:0px;
+                top:200px
+            }
+            100%{
+               
+                left:0px;
+                top:0px
+            }
+        }
+        div{
+            width: 100px;
+            height: 100px;
+            position: relative;
+            background-color: rgb(0, 0, 0);
+            animation-name:mypage;
+            animation-duration: 8s;
+            animation-iteration-count: 3;
+            animation-direction: alternate;
+        
+        }
+        @media screen and  (width:480px) and (max-width:600px){
+            body{
+                background-color: red;
+            }
+            div{
+                background-color: rgb(55, 255, 5)
+                ;
+            }
+        }
+        @media screen and (min-width:601px) and (max-width:1000px){
+            body{
+                background-color: blue;
+            }
+        }
+    </style>
+    
+</head>
+<body>
+    
+    <div>
+<a href="pdf" download=""></a>
+    </div>
+</body>
+</html>
